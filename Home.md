@@ -6,11 +6,14 @@ Welcome to the documentation for Audax Engine, a game engine designed to facilit
 ---
 
 Table of Contents
-[Getting Started]()
-[Creating a Story]()
-[Adding Chapters and Episodes]()
-[Working with Characters]()
-[Creating Game Maps and Areas]()
-[Handling Choices and Dialogue Sections]()
-[Interactions and Items]()
+- [Getting Started]()
+- [Creating a Story]()
+- [Adding Chapters and Episodes]()
+- [Working with Characters]()
+- [Creating Game Maps and Areas]()
+- [Handling Choices and Dialogue Sections]()
+- [Interactions and Items]()
+
+---
+
 Let's dive into the details of each topic.
