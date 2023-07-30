@@ -20,8 +20,7 @@ import me.adversing.story.MainStory;
 Step 2: Create Audax Engine
 Instantiate the AudaxEngine class in your Main class:
 
-java
-Copy code
+
 public class Main {
 
     private static AudaxEngine engine;
@@ -33,6 +32,8 @@ public class Main {
         // Other setup code...
     }
 }
+
+
 Step 3: Create the Main Story
 In this example, we have a MainStory class extending the Story class. This class represents the main story of your game and contains the chapters and episodes that constitute the narrative.
 
@@ -70,11 +71,12 @@ public class MainStory extends Story {
 
     }
 }
+
+
 Step 4: Run the Game
 Finally, in the main method, create an instance of your MainStory class, set it as active, and call its onStart method to start the game.
 
-java
-Copy code
+
 public static void main(String[] args) {
     engine = new AudaxEngine();
     storyHandler = new StoryHandler();
